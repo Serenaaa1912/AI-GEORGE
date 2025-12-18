@@ -1,0 +1,7 @@
+{
+  "name": "George - Assistant de Serena",
+  "description": "Un assistant vocal professionnel nommé George, conçu pour répondre à toutes vos questions concernant le parcours de Serena Dellazzeri.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
